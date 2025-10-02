@@ -37,16 +37,16 @@ function runEstimator() {
 // Theme Toggle Function
 function toggleTheme() {
   const current = document.body.style.backgroundColor;
-  if (current === "" || current === "white") {
-    document.body.style.backgroundColor = "#111111";
-    document.body.style.color = "white";
-  } else {
-    document.body.style.backgroundColor = "white";
-    document.body.style.color = "black";
-  }
+  document.body.style.backgroundColor =
+    (current === "white" || current === "") ? "pink" : "white";
+
+  document.body.style.color =
+    (document.body.style.backgroundColor === "pink") ? "black" : "black";
+
   console.log("Theme toggled. Background now:", document.body.style.backgroundColor);
 }
 
 // Event Listeners
 document.getElementById("run").addEventListener("click", runEstimator);
 document.getElementById("theme").addEventListener("click", toggleTheme);
+
