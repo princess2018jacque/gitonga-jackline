@@ -9,17 +9,3 @@ It helps first-year students during Orientation Week by providing:
 
 Built with **HTML5, CSS, and vanilla JavaScript only**. Runs inside a Docker container for portability.
 
----
-
-## Run Locally (No Docker)
-1. Open the file `public/index.html` in your browser.  
-2. On load, it will prompt for your name and display your greeting.  
-3. Click **Run Estimator** to calculate weekly costs.  
-4. Use **Toggle Theme** to switch background colors.
-
----
-
-## Run with Docker
-1. Build the Docker image:
-   ```bash
-   docker build -t usiu-first-year:v1 .
