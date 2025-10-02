@@ -1,0 +1,58 @@
+:root {
+  --day-bg: #ffffff;
+  --day-text: #000000;
+  --night-bg: #111111;
+  --night-text: #ffffff;
+  --accent: #0057b7; /* USIU-inspired blue */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--day-bg);
+  color: var(--day-text);
+  line-height: 1.6;
+  text-align: center;
+}
+
+header {
+  background: var(--accent);
+  color: white;
+  padding: 1rem;
+}
+
+main {
+  padding: 2rem;
+}
+
+button {
+  margin: 0.5rem;
+  padding: 0.7rem 1.2rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #003f87;
+}
+
+pre {
+  background: #f4f4f4;
+  padding: 1rem;
+  border-radius: 5px;
+  text-align: left;
+  max-width: 400px;
+  margin: 1rem auto;
+}
+
+footer {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: #eee;
+}
